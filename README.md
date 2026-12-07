@@ -14,10 +14,20 @@ A character-level LSTM neural network trained on the works of William Shakespear
 **Generated output:**
 ```
 ROMEO:
-Now her practises your a in my leave that bame, the rest to
-I, the respect and each.
+Now a fellow, as then, if he then are earn the seizmment compexarate poison what have lover it full of speak a great deast firsacted them pivented and and gentleman!
 
-DUKE OF MARK
+CLEOPATRA:
+There's
+mowther: he be it begg'd
+Have his turn's fair, and did such theh good this have I know not, sir.
+
+CRESSIDA:
+That would a way contriat was your converous shall not do might see.
+
+CLAUDIO:
+We, if you have loyals that the state
+the saye
+To do me their brow'd him of eartheself to bear our drils. Then begin to all.
 ```
 
 ## Features
