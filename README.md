@@ -4,7 +4,7 @@
 A character-level LSTM neural network trained on the works of William Shakespeare. It is an part of My learning 
 
 <p align="center">
-  <img src="img/banner.jpg" width="500" alt="Training loss curve">
+  <img src="img/banner.jpg" width="900" alt="Training loss curve">
 </p>
 ## Demo
 
